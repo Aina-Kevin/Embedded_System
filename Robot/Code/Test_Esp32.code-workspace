@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "../../../../Desktop/Test_Esp32"
+		},
+		{
+			"name": "Test_Esp32",
+			"path": "../Test_Esp32"
+		},
+		{
+			"name": "test_mqtt",
+			"path": "../test_mqtt"
+		},
+		{
+			"name": "Voiture_ele",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
